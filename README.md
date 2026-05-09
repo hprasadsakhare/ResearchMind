@@ -78,4 +78,5 @@ source .venv/bin/activate
 
 ---
 
+
 This README is a concise guide to run and understand the ResearchMind project. If you want, I can (a) add a richer offline fallback using cached real responses, (b) remove the `OPENAI_API_KEY` from `.env` and guide on secure configuration, or (c) add an automated health-check that warns when quota is low.
